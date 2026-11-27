@@ -221,3 +221,6 @@ aside li a:hover{color:var(--gold2)}
 .post-list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 @media(max-width:900px){.post-list{grid-template-columns:1fr}}
 .illu{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:-16px;margin-bottom:20px}
+
+/* grey blending */
+.gb{background:var(--cream2)}.gb-card .body{padding:30px 28px 32px}.gb-n{font-family:var(--sans);font-size:.72rem;letter-spacing:.3em;color:var(--gold2);font-weight:600;margin-bottom:12px;display:block}.gb-ctas{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
